@@ -1,0 +1,15 @@
+# KiCad local state and generated caches
+fp-info-cache
+*.kicad_prl
+_autosave-*
+*.tmp
+~*.lck
+
+# Editor and project backups
+*-backups/
+*.kicad_sch-bak
+*.kicad_pcb-bak
+*.bak
+*.bck
+*.FCBak
+*~

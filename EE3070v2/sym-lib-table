@@ -1,0 +1,8 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "Crystal_Wurth_WE-XTAL")(type "KiCad")(uri "${KIPRJMOD}/Libary/symbols/Crystal_Wurth_WE-XTAL.kicad_sym")(options "")(descr ""))
+  (lib (name "Slotcard_Template")(type "KiCad")(uri "${KIPRJMOD}/Libary/symbols/Slotcard_Template.kicad_sym")(options "")(descr ""))
+  (lib (name "Transistor_Wurth_WL-OCPT")(type "KiCad")(uri "${KIPRJMOD}/Libary/symbols/Transistor_Wurth_WL-OCPT.kicad_sym")(options "")(descr ""))
+  (lib (name "MagIC_Wurth_MagIC-FDSM")(type "KiCad")(uri "${KIPRJMOD}/Libary/symbols/MagIC_Wurth_MagIC-FDSM.kicad_sym")(options "")(descr ""))
+  (lib (name "Chung_Collection")(type "KiCad")(uri "${KIPRJMOD}/Libary/symbols/Chung_Collection.kicad_sym")(options "")(descr ""))
+)
